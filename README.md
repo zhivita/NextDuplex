@@ -5,3 +5,4 @@ Official repository for NextDuplex, a multi-tier benchmark for full-duplex voice
 Coming Soon — The full codebase, benchmark datasets, evaluation harness, and reproduction scripts will be publicly released soon.
 
 Stay tuned for updates!
+huggingface datasets: https://huggingface.co/datasets/ZhiVita/NextDuplex
